@@ -1,0 +1,16 @@
+{
+  "baseUrl": "https://www.saucedemo.com/",
+  "user": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "checkout": {
+    "firstName": "Juan",
+    "lastName": "Perez",
+    "postalCode": "110111"
+  },
+  "items": [
+    "sauce-labs-onesie",
+    "sauce-labs-bike-light"
+  ]
+}
